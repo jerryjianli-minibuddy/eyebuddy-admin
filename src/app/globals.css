@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --orange: #FF6B35;
+  --cream: #FFF8F0;
+}
+
+body {
+  background-color: var(--cream);
+}
+
+/* Product description preview styling */
+.description-preview p {
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+  font-size: 0.875rem;
+  color: #374151;
+}
+
+.description-preview strong {
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Simple scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb {
+  background: #FF6B35;
+  border-radius: 3px;
+}
